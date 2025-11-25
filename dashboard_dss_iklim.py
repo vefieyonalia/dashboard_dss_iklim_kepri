@@ -3,7 +3,7 @@ import pandas as pd
 import io
 import plotly.express as px
 
-st.set_page_config(page_title="DSS Iklim Kepri", layout="wide")
+st.set_page_config(page_title="KEPRI - SM TAREMPA", layout="wide")
 
 st.title("🌦️ Decision Support System Iklim - Kepulauan Riau")
 st.markdown("Mendukung literasi iklim dan berpikir komputasi calon guru fisika melalui analisis data cuaca harian.")
@@ -98,4 +98,5 @@ with st.expander("📁 Lihat dan Unduh Data Lengkap"):
         writer.close()
 
     st.download_button(label="Unduh Excel", data=buffer.getvalue(), file_name="C:/Users/hp/Downloads/hasil_dss_iklim (2).xlsx", mime="application/vnd.ms-excel")
+
 
