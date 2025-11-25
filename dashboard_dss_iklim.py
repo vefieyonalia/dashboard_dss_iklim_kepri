@@ -97,4 +97,5 @@ with st.expander("📁 Lihat dan Unduh Data Lengkap"):
         data.to_excel(writer, sheet_name='Hasil DSS', index=False)
         writer.close()
 
-    st.download_button(label="Unduh Excel", data=buffer.getvalue(), file_name="hasil_dss_iklim.xlsx", mime="application/vnd.ms-excel")
+    st.download_button(label="Unduh Excel", data=buffer.getvalue(), file_name="C:/Users/hp/Downloads/hasil_dss_iklim (2).xlsx", mime="application/vnd.ms-excel")
+
