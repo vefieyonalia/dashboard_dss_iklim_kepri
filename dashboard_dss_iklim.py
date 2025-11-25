@@ -3,7 +3,7 @@ import pandas as pd
 import io
 import plotly.express as px
 
-st.set_page_config(page_title="KEPRI - SM TAREMPA", layout="wide")
+st.set_page_config(page_title="DSS Iklim Kepri", layout="wide")
 
 st.title("🌦️ Decision Support System Iklim - Kepulauan Riau")
 st.markdown("Mendukung literasi iklim dan berpikir komputasi calon guru fisika melalui analisis data cuaca harian.")
@@ -47,7 +47,7 @@ def process_data(uploaded_file):
 if uploaded_file:
     data = process_data(uploaded_file)
 else:
-    data = process_data("KEPRI.xlsx")
+    data = process_data("KEPRI - SM TAREMPA.xlsx")
 
 # Sidebar: Pilih Tanggal
 st.sidebar.header("📅 Filter Tanggal")
@@ -96,7 +96,4 @@ with st.expander("📁 Lihat dan Unduh Data Lengkap"):
     with pd.ExcelWriter(buffer, engine='xlsxwriter') as writer:
         data.to_excel(writer, sheet_name='Hasil DSS', index=False)
         writer.close()
-
-    st.download_button(label="Unduh Excel", data=buffer.getvalue(), file_name="C:/Users/hp/Downloads/hasil_dss_iklim (2).xlsx", mime="application/vnd.ms-excel")
-
-
+    st.download_button(label="Unduh Excel", data=buffer.getvalue(), file_name="hasil_dss_iklim.xlsx", mime="application/vnd.ms-excel")
